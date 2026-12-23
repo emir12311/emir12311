@@ -15,5 +15,5 @@ C, Python, Linux, Git, Clang, PyQt
 
 ## Contact
 
-- Email: emir12311.dev@gmail.com
+- Email: work@emir12311.dev
 - Discord: emir12311
